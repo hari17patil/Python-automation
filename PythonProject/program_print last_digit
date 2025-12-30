@@ -1,0 +1,9 @@
+#print last digit given number
+
+num = int(input("enter the number"))
+print(num)
+
+print("Last number is:",num)
+
+    
+print("Last digit is:", num%10)
